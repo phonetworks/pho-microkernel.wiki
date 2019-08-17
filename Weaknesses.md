@@ -5,4 +5,4 @@
 * plus class names in  Cypher go all lowercase!
 * these all contradict and create a mess.
 * $user->getIsPending() same as $user->attributes()->IsPending while the recipe states it as "is_pending"
-* the problem is all function names are lowercase in general, whereas the internal values are kept in upper-camelized format; which is, again, contradictory!
+* the problem is all function names are lowercase in general, whereas the internal values are kept in upper-camelized format; which is, again, contradictory and confusing for the end-user! See: https://github.com/phonetworks/graphjs-server (not proud!)
